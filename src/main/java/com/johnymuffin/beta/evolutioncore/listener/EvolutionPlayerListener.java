@@ -5,7 +5,7 @@ import com.johnymuffin.beta.evolutioncore.utils.BetaEvolutionsUtils;
 import com.johnymuffin.beta.evolutioncore.EvolutionCache;
 import com.johnymuffin.beta.evolutioncore.EvolutionCore;
 import com.johnymuffin.beta.evolutioncore.event.PlayerEvolutionAuthEvent;
-import com.legacyminecraft.poseidon.event.player.AsyncPlayerPreLoginEvent;
+import org.bukkit.event.player.AsyncPlayerPreLoginEvent;
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;

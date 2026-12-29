@@ -6,12 +6,12 @@
 
     <groupId>com.johnymuffin.beta</groupId>
     <artifactId>EvolutionCore</artifactId>
-    <version>1.4.1</version>
+    <version>1.4.2</version>
 
     <properties>
         <java.version>25</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <poseidon.version>2.0.0</poseidon.version>
+        <poseidon.version>2.0.0-rc-6</poseidon.version>
     </properties>
 
     <repositories>
